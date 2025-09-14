@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Invoice Extractor & Generator",
+  "description": "An intelligent invoice generator that can auto-fill details by extracting data from an uploaded invoice image using AI. Users can then edit and print the final invoice.",
+  "requestFramePermissions": []
+}
